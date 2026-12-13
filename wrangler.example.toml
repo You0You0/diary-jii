@@ -1,0 +1,16 @@
+name = "diary-jii"
+main = "src/index.js"
+compatibility_date = "2026-07-07"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "diary-db"
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[vars]
+BOT_USERNAME = ""
+WORKER_URL = ""
+ALLOWED_USERS = ""
+
+[triggers]
+crons = ["0 0 * * *", "0 13 * * *", "0 2 1 * *"]

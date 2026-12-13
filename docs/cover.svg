@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">日记姬 · Diary Jii</title>
+  <desc id="desc">月亮升起在河岸的小城上空，一架纸飞机从桥上飞过。在 Telegram 里，写下今天。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#192445"/><stop offset=".48" stop-color="#495680"/><stop offset=".78" stop-color="#c68891"/><stop offset="1" stop-color="#ffb68b"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#cd8f8c"/><stop offset=".4" stop-color="#796c94"/><stop offset="1" stop-color="#38476f"/></linearGradient>
+    <linearGradient id="shade"><stop stop-color="#141c38"/><stop offset=".28" stop-color="#1c2849" stop-opacity=".96"/><stop offset=".62" stop-color="#233454" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffdb96" stop-opacity=".55"/><stop offset="1" stop-color="#ffc890" stop-opacity="0"/></radialGradient>
+    <path id="star" d="M0 -8 Q1 -1 6 0 Q1 1 0 8 Q-1 1 -6 0 Q-1 -1 0 -8" fill="#ffe9bc"/>
+    <g id="house"><path d="M0 0v-24l16-9 16 9V0" fill="#353b60"/><path d="M4-18h4v6H4zm9 0h4v6h-4zm9 0h5v6h-5z" fill="#ffcf92"/></g>
+    <g id="lamp"><path d="M0 0v-42" stroke="#17233f" stroke-width="3"/><circle cy="-42" r="19" fill="url(#glow)"/><circle cy="-42" r="4" fill="#ffe4ac"/></g>
+    <clipPath id="frame"><rect width="1280" height="400" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1280v400H0z"/>
+    <circle cx="1013" cy="148" r="210" fill="url(#glow)"/>
+    <circle cx="1013" cy="148" r="65" fill="#ffebbc"/>
+    <path d="M863 180h114l-30-4h-58zm154-24h141l-59-6h-34zm67-14h157l-45-4h-61zM735 204h159l-24-4h-94z" fill="#ffd4b0" opacity=".53"/>
+    <g fill="#fff1d2">
+      <circle cx="479" cy="86" r="1.8"/><circle cx="623" cy="50" r="2"/><circle cx="573" cy="163" r="1.7"/><circle cx="872" cy="131" r="1.5"/><circle cx="941" cy="39" r="1.8"/><circle cx="1167" cy="105" r="2"/><circle cx="1234" cy="67" r="1.8"/><circle cx="782" cy="35" r="1.3"/><circle cx="706" cy="121" r="1.5"/><circle cx="1092" cy="67" r="1.1"/><circle cx="542" cy="38" r="1.1"/><circle cx="890" cy="83" r="1.3"/>
+    </g>
+    <use xlink:href="#star" x="685" y="75"/><use xlink:href="#star" x="1130" y="43"/><use xlink:href="#star" x="525" y="116"/>
+    <path d="M330 299l265-93 51 20 79-11 58 20 31-5 63 14 100 9 69-13 64-27 38 5 73-28 59-8v143H330z" fill="#655a7a"/>
+    <path d="M345 290l240-68 120 24 46-8 87 23 130 8 107-14 76-27 33 4 96-31v93H345z" fill="#494b70"/>
+    <path d="M0 278h1280v122H0z" fill="url(#lake)"/>
+    <g fill="none" stroke-linecap="round" stroke="#ffd19d">
+      <path d="M977 282h71m-93 5h64m10 2h35m-80 7h68m-94 4h16m25 1h36m-59 7h80m-92 6h50m-23 7h28m11-4h22m-83 12h74m-60 8h28m-64 10h54m14 4h30m-67 12h37m-62 10h22m15 10h39" stroke-width="3" opacity=".85"/>
+      <path d="M655 295h141m-68 18h120m20-22h57m-127 52h86m-121 23h81m286-65h128m-147 28h90m-152 42h81m-361 15h101m270-28h69" opacity=".48"/>
+    </g>
+    <use xlink:href="#house" x="705" y="279"/><use xlink:href="#house" x="741" y="280"/><use xlink:href="#house" x="780" y="280"/><use xlink:href="#house" x="1100" y="278"/><use xlink:href="#house" x="1135" y="278"/><use xlink:href="#house" x="1172" y="278"/>
+    <path d="M1149 280v-43h19v-17h20v-12h32v42h10v-69h29v25h21v74z" fill="#293352"/>
+    <path d="M1236 190h5v6h-5zm11 0h5v6h-5zm0 14h5v6h-5zm0 12h5v6h-5zm-49 3h6v5h-6zm11 0h6v5h-6zm-11 11h6v5h-6zm40 7h5v5h-5z" fill="#ffc389"/>
+    <g fill="#192641">
+      <path d="M420 269h860v24h-61c-2-32-121-32-127 0h-16c-6-32-124-32-130 0h-16c-5-32-124-32-130 0h-16c-4-32-125-32-130 0H420z"/>
+      <path d="M477 257h803v3H477zm0 6h803v2H477z"/>
+      <path d="M510 264h770" stroke="#192641" stroke-width="11" stroke-dasharray="2 14" fill="none"/>
+    </g>
+    <use xlink:href="#lamp" x="643" y="268"/><use xlink:href="#lamp" x="791" y="268"/><use xlink:href="#lamp" x="938" y="268"/><use xlink:href="#lamp" x="1084" y="268"/><use xlink:href="#lamp" x="1230" y="268"/>
+    <path d="M0 192l400 38q144 68 218 64l134 43 45 63H0zm1280 90-42 18-29 35-68 18-37 47h176z" fill="#1c2949"/>
+    <path d="M0 0h1280v400H0z" fill="url(#shade)"/>
+    <path d="M439 240C585 258 695 188 642 159C595 134 554 249 758 114" fill="none" stroke="#fbd1a6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 9"/>
+    <g transform="translate(741 97) rotate(-13)">
+      <path fill="#fff2d5" d="M0 4 98-16 53 44 34 22 24 35 21 16z"/><path fill="#d89383" d="M21 16 98-16 34 22 24 35z"/><path fill="#ae6670" d="M24 35 34 22 98-16 28 19z"/>
+    </g>
+    <g transform="translate(84 75)">
+      <path d="M0 1q10-3 20 3Q30-2 40 1v27q-10-2-20 3Q10 26 0 28zM20 4v26" fill="none" stroke="#ffc799" stroke-width="2.5" stroke-linejoin="round"/>
+      <path fill="#ffc799" d="M29-1h6v16l-3-3-3 3z"/>
+      <text x="60" y="24" font-family="Verdana, sans-serif" font-weight="bold" font-size="22" letter-spacing="6" fill="#ffcfaa">DIARY JII</text>
+      <text x="-7" y="151" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="105" font-weight="bold" letter-spacing="11" fill="#fff5df">日记姬</text>
+      <text y="226" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="30" letter-spacing="2" fill="#f6decd">在 Telegram 里，写下今天。</text>
+    </g>
+  </g>
+</svg>

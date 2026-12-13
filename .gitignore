@@ -1,0 +1,50 @@
+# Cloudflare & personal configuration
+.wrangler/
+wrangler.toml
+wrangler.json
+wrangler.jsonc
+wrangler.local.*
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+
+# Local data, snapshots and reference projects
+*.sqlite*
+*.db
+*.db-*
+diary_*.txt
+backups/
+.*-rollback/
+/参考项目/
+/release/
+/GITHUB-PUBLISH.md
+
+# Dependencies
+node_modules/
+coverage/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+worker-bundled.js
+
+# Debug / temp
+.tmp-diff.txt
+*.log

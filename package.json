@@ -1,0 +1,19 @@
+{
+  "name": "diary-jii",
+  "private": true,
+  "description": "日记姬 · 在 Telegram 里写日记、用对话找回生活片段的自托管机器人。",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test tests/*.test.mjs",
+    "build": "esbuild src/index.js --bundle --format=esm --outfile=dist/worker.js --charset=utf8",
+    "check": "npm test && npm run build",
+    "setup": "node scripts/setup.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "wrangler": "4.155.0"
+  }
+}
